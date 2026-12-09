@@ -1,0 +1,148 @@
+# 已部署至公开仓库 amphiscope/superint-releases/.github/workflows/notices.yml
+# 配套脚本：amphiscope/superint-releases/scripts/publish-notice.py（完全自包含，无需访问私有主仓库）
+#
+# 唯一需要配置的一次性 Secret：
+#   在 amphiscope/superint-releases -> Settings -> Secrets and variables -> Actions 中新增：
+#   SUPERINT_SIGNING_KEY_B64 = 现有发布私钥文件（preview.ed25519）的 base64 编码
+#   （在本地终端执行：`base64 < /path/to/preview.ed25519 | tr -d '\n' | pbcopy`，直接粘贴即可）
+#
+# 配置完成后自动具备两套能力：
+#   1. 【人工一键发公告】电脑或手机 GitHub App 打开 Actions -> Publish SuperInt Notices -> Run workflow
+#      选择 add，填好渠道 / 标题 / 摘要 / 原文链接 / 有效小时数，约 15 秒全网客户端顶部即收到提醒。
+#   2. 【每 30 分钟自动搬运】定时任务自动拉取 didcodexreset.com 公开重置 API；
+#      仅当公告内容真正变化（或签名有效期不足 7 天）时才重新签名并提交，零垃圾 commit。
+#      在尚未配置 Secret 前，定时任务会自动静默跳过，不会发失败邮件。
+
+name: Publish SuperInt Notices
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "操作模式：add（手动发公告） / sync-public（二次搬运公开源） / prune（清理过期）"
+        required: true
+        default: "add"
+        type: choice
+        options:
+          - add
+          - sync-public
+          - prune
+      provider:
+        description: "对应模型渠道（add 模式必填）"
+        required: false
+        default: "codex"
+        type: choice
+        options:
+          - codex
+          - claude
+          - antigravity
+          - workbuddy
+          - gemini
+          - all
+      kind:
+        description: "通知类型"
+        required: false
+        default: "reset"
+        type: choice
+        options:
+          - reset
+          - promo
+          - incident
+          - info
+      title:
+        description: "标题（例如：Codex 额度已重置）"
+        required: false
+        default: ""
+      summary:
+        description: "一句话摘要（例如：OpenAI 官方发放新一轮限时额度重置，重启或刷新可见）"
+        required: false
+        default: ""
+      url:
+        description: "官方原帖链接（仅支持 x.com / openai.com / anthropic.com 等白名单域名，可留空）"
+        required: false
+        default: ""
+      hours:
+        description: "展示有效时长（小时，过期后全网客户端自动隐藏）"
+        required: false
+        default: "72"
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: superint-notices
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout releases repo
+        uses: actions/checkout@v4
+
+      - name: Check signing secret availability
+        id: secret_check
+        env:
+          SUPERINT_SIGNING_KEY_B64: ${{ secrets.SUPERINT_SIGNING_KEY_B64 }}
+        run: |
+          if [ -z "$SUPERINT_SIGNING_KEY_B64" ]; then
+            if [ "${{ github.event_name }}" = "schedule" ]; then
+              echo "SUPERINT_SIGNING_KEY_B64 not configured yet — skipping scheduled sync cleanly."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "::error::Missing repository secret SUPERINT_SIGNING_KEY_B64. Configure it in Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - name: Setup Go
+        if: steps.secret_check.outputs.skip != 'true'
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+
+      - name: Generate and sign channels/notices-v1.json
+        if: steps.secret_check.outputs.skip != 'true'
+        env:
+          SUPERINT_SIGNING_KEY_B64: ${{ secrets.SUPERINT_SIGNING_KEY_B64 }}
+        run: |
+          mkdir -p channels
+          MODE="${{ github.event.inputs.mode || 'sync-public' }}"
+          if [ "$MODE" = "add" ]; then
+            python3 scripts/publish-notice.py add \
+              --standalone \
+              --provider "${{ github.event.inputs.provider }}" \
+              --kind "${{ github.event.inputs.kind }}" \
+              --title "${{ github.event.inputs.title }}" \
+              --summary "${{ github.event.inputs.summary }}" \
+              --url "${{ github.event.inputs.url }}" \
+              --hours "${{ github.event.inputs.hours }}" \
+              --key-env SUPERINT_SIGNING_KEY_B64 \
+              --out "$PWD/channels/notices-v1.json"
+          elif [ "$MODE" = "prune" ]; then
+            python3 scripts/publish-notice.py prune \
+              --standalone \
+              --key-env SUPERINT_SIGNING_KEY_B64 \
+              --out "$PWD/channels/notices-v1.json"
+          else
+            python3 scripts/publish-notice.py sync-public \
+              --standalone \
+              --key-env SUPERINT_SIGNING_KEY_B64 \
+              --out "$PWD/channels/notices-v1.json"
+          fi
+
+      - name: Commit signed notices feed if changed
+        if: steps.secret_check.outputs.skip != 'true'
+        run: |
+          git config user.name "superint-bot"
+          git config user.email "bot@superint.cc"
+          if git diff --quiet -- channels/notices-v1.json && [ -z "$(git status --porcelain channels/notices-v1.json)" ]; then
+            echo "No notice changes."
+            exit 0
+          fi
+          git add channels/notices-v1.json
+          git commit -m "notices: update signed notices-v1.json"
+          git push
