@@ -1,0 +1,583 @@
+{
+  "schema": 1,
+  "packName": "SuperInt 东方藏书票云端图池 (64 景)",
+  "updatedAt": "2026-12-10T17:10:05Z",
+  "items": [
+    {
+      "id": "exl-001",
+      "title": "叠嶂晨光",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-001.webp",
+      "sha256": "da29b106aefe8207ee06c250eb8c0b7106c3fb5c8060f375797d28e63f8f0a70",
+      "size": 2484,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-002",
+      "title": "云岭松涛",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-002.webp",
+      "sha256": "e133b641edbf14c6cdfcc3cc6add5360a53c6ff7a49996c4bc09f3266b6fdc7b",
+      "size": 2498,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-003",
+      "title": "远岫微明",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-003.webp",
+      "sha256": "06ece8c7b3ba6b90d352ccbbff305e3fe69ff1f193fd25dcc32d22dec5173d58",
+      "size": 2678,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-004",
+      "title": "霜峰独秀",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-004.webp",
+      "sha256": "a46cb2c096818fcaff34488b02fb2b137a2ff4e5d22cceeea9c51c8b722dad79",
+      "size": 2456,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-005",
+      "title": "雪岭云海",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-005.webp",
+      "sha256": "18d39649b1041d866068bdf24c7d44d3799ac5381b624b03d2e4d3a2e77858a8",
+      "size": 2654,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-006",
+      "title": "青峦听风",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-006.webp",
+      "sha256": "3ddad6d5c90262280b7170ae79b4a293a2e55e0810d637aa4bbf53fbf9734ee8",
+      "size": 2428,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-007",
+      "title": "暮山烟岚",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-007.webp",
+      "sha256": "c6c19ce13a41577600ef007313a0f99523a1876b7d32c54492b673fb18a36e22",
+      "size": 2484,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-008",
+      "title": "寒山晴雪",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-008.webp",
+      "sha256": "239ec4cb44ab47725035d260c207d383f18dcd06c4b4559ad4e7253cf34a98a3",
+      "size": 2604,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-009",
+      "title": "小桥静水",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-009.webp",
+      "sha256": "564e7154ea4a445e2253bcd1c86c8d32173c28ebe9e0cd32bfcc98256cd4a251",
+      "size": 1240,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-010",
+      "title": "镜湖孤舟",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-010.webp",
+      "sha256": "fad0ccf8f4b4c4ae6afb3d011fe59c409f35921508707a122f5b094c166a87b9",
+      "size": 1442,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-011",
+      "title": "清溪石韵",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-011.webp",
+      "sha256": "a1593e797ff2356631e0498405122aa50c2fbb3082b5fcdf7619285a3d52d6ef",
+      "size": 1212,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-012",
+      "title": "平沙落雁",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-012.webp",
+      "sha256": "98d5d3038ab5cb765287247588a9e1b98ee60ae8fe8e5a290404cafc821f81cf",
+      "size": 1424,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-013",
+      "title": "月泊寒江",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-013.webp",
+      "sha256": "fa8a7177501b1fcfac10ffe47bd3873b458d5175b2148dabaeb5e04ff40d00a2",
+      "size": 1302,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-014",
+      "title": "翠潭微澜",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-014.webp",
+      "sha256": "c54fe56125f92c490f106fadfe22ca81057d2c67e383a3cd358e5ba3e4f6960b",
+      "size": 1400,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-015",
+      "title": "晚渡归帆",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-015.webp",
+      "sha256": "f9cd541c8a883a5e69e2d5a47a612cfb5001ed0209971553a0b0bedc3e2f7a3b",
+      "size": 1334,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-016",
+      "title": "冰溪初解",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-016.webp",
+      "sha256": "7e9df79472f0c424a7cb72db86cd9ded79cc045875ca19882c5b53d30201cd5b",
+      "size": 1498,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-017",
+      "title": "松风清昼",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-017.webp",
+      "sha256": "e032201824916792793c8dc8b4adc20fc76b000f47140e1ece87884cf0301d1c",
+      "size": 1836,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-018",
+      "title": "悬崖古松",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-018.webp",
+      "sha256": "9a11b2cd40b5cc339499231a341383f2b9bb1f1c70943a60de64b13d283196e4",
+      "size": 1986,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-019",
+      "title": "细雨青针",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-019.webp",
+      "sha256": "2eb549aa79b8c1a9744965da2a3e35bd4b05f8fdb3b2e9482b4e5f6c0a79cc2c",
+      "size": 1892,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-020",
+      "title": "霜松迎客",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-020.webp",
+      "sha256": "bbc266e8b1f3ca7c3f705ef4b1c38cd5da2899e58f0cb5d7743e9dc15a9ad799",
+      "size": 1846,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-021",
+      "title": "月下松影",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-021.webp",
+      "sha256": "ccb652bf41f629d5657f241ef25208613ed3cfb8e0fb0157fee37c06cf591955",
+      "size": 1878,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-022",
+      "title": "翠柏幽谷",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-022.webp",
+      "sha256": "7c7e95399b4fd1be56d18dca83d233fcdb5c199bf507a3a5ed6c4bbf2d57be82",
+      "size": 1908,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-023",
+      "title": "晚霞老松",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-023.webp",
+      "sha256": "ab09b9ffa8ea147c6602922eba04114cf24eb6afe62715c7110adbd4318471a0",
+      "size": 1804,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-024",
+      "title": "雪压青松",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-024.webp",
+      "sha256": "41f3963e2bf8b373d578bf0e4a868ecd2c489bde39adb3526038b35094aac4a1",
+      "size": 1894,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-025",
+      "title": "竹影清窗",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-025.webp",
+      "sha256": "5879effaeb111064da14c55cc6713a2c2bec6ae5b9b02327e8fafc4cd8534c0e",
+      "size": 2532,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-026",
+      "title": "修竹映月",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-026.webp",
+      "sha256": "ba6cef66e671a0f731f4850180d928fc66e6a696bb4f659493719a67310c5c66",
+      "size": 2430,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-027",
+      "title": "雨打新篁",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-027.webp",
+      "sha256": "d44d626a121a5c66eeffa415894497bde2dea5208fe8cff87544adc53d925676",
+      "size": 2516,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-028",
+      "title": "秋竹疏风",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-028.webp",
+      "sha256": "8bf310f5b250e07b41482fc182ce0843592e7cc1d09c65662a09391612130d4f",
+      "size": 2494,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-029",
+      "title": "寒窗听竹",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-029.webp",
+      "sha256": "1d9d4780e93fd48fe52fc12440d10aa93e2bcd7a8519e792df5bd4af7b24e19d",
+      "size": 2530,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-030",
+      "title": "翠篁滴露",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-030.webp",
+      "sha256": "7aeb4510d40fd7ff227d75c1c1f22234b0b822fcbfa3f74568234361ad7b4368",
+      "size": 2418,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-031",
+      "title": "斜阳竹径",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-031.webp",
+      "sha256": "6326059537ec741d2fe08d76d5d6d1c22ca90e30e679e9ec1e6b7f35b8914ef7",
+      "size": 2532,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-032",
+      "title": "雪后青竹",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-032.webp",
+      "sha256": "b321a15c3a36a9ce97a60c8cf338755d5f64a07d42a750842398b00a8c02280c",
+      "size": 2530,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-033",
+      "title": "寒梅初雪",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-033.webp",
+      "sha256": "8d375456fdfb30c8507aa99bf866cd7fdb0a5580f7bc52e7574d4b3ee188de62",
+      "size": 1448,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-034",
+      "title": "清池净莲",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-034.webp",
+      "sha256": "64d2d16a3d74d309b0fc5c1bc151d19c962add2d91c8b0c95ae0161bb147ca94",
+      "size": 1806,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-035",
+      "title": "暗香疏影",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-035.webp",
+      "sha256": "cd37999ae8aaa5e2794951176c951cb958cb1be1f1910301ed5582925fa144fe",
+      "size": 1322,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-036",
+      "title": "霜菊淡雅",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-036.webp",
+      "sha256": "f21ea2b3296f8ff8d46f1fdadcc79adbc8cc8e3f3b22f1f44781665bf35658a7",
+      "size": 1776,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-037",
+      "title": "月影新梅",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-037.webp",
+      "sha256": "3a9c1fdbff134162da0e754897fb96d552759a650e3b119a6211bec590db9aa5",
+      "size": 1438,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-038",
+      "title": "荷风清夏",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-038.webp",
+      "sha256": "427a52ff94f6c9f4de8d297fe3878f17cacd29470b3917bdfda70742ad4aea6d",
+      "size": 1882,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-039",
+      "title": "晚杏微红",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-039.webp",
+      "sha256": "cd95287f9e9ec7b790a45cd1eebd7ae22d35b984446511ea1b35e7a128fc848d",
+      "size": 1386,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-040",
+      "title": "踏雪寻梅",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-040.webp",
+      "sha256": "a9d1350341064d81523326ccef248e111699481abaaeca611665911c0e6b0c1f",
+      "size": 1790,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-041",
+      "title": "幽谷飞泉",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-041.webp",
+      "sha256": "a450054935e40d7fc405f17837ca30625851123d9e238ad1f2f3a34f5057f3f1",
+      "size": 2656,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-042",
+      "title": "石涧清流",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-042.webp",
+      "sha256": "5af0ca7405c907a340aeeadb10001cab40d57f9988724f21556ee09d1c50e475",
+      "size": 2676,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-043",
+      "title": "细瀑鸣玉",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-043.webp",
+      "sha256": "cd4697d1dcd1728442de4c3dc8492e8b340271a3d3154310111c94e40c9a3d36",
+      "size": 2684,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-044",
+      "title": "秋涧霜泉",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-044.webp",
+      "sha256": "67721106c4633c429e64cc35f696da93c56ea68908e17be57a0b3b923f03c575",
+      "size": 2476,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-045",
+      "title": "夜瀑听声",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-045.webp",
+      "sha256": "e30c2fe14e0c3f41b331bb099a7326a573286e627b877c69fdaf3cedb9ee0b50",
+      "size": 2554,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-046",
+      "title": "翠谷深泉",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-046.webp",
+      "sha256": "9971327a809ba3969b6bb8343cc52efc562e79dbd8e44d7db0f388eaaf937d88",
+      "size": 2536,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-047",
+      "title": "夕照飞流",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-047.webp",
+      "sha256": "641cabc0aae6dc0c1c596bace312a55d3bbe655263dc44e5be0ec40f81d74577",
+      "size": 2548,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-048",
+      "title": "寒崖冰泉",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-048.webp",
+      "sha256": "8598c0bff38279c2277efb3cd7109d12c431f187e5710217a8e865e678c86d5f",
+      "size": 2558,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-049",
+      "title": "檐下书灯",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-049.webp",
+      "sha256": "7a8a97455b7a8b5bc15ff4459a46bfb5f0cc62516f1617aec9041c7fbe6ff562",
+      "size": 1810,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-050",
+      "title": "清茶展卷",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-050.webp",
+      "sha256": "5ca8bc1dbb1337de4b6f9df12815a5bfbb616bef111fa8f97defa2ca45034dbe",
+      "size": 1056,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-051",
+      "title": "雨窗墨香",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-051.webp",
+      "sha256": "ef6f08377d1bb55ee85a61b40117971b3c8bf76ce5a3b2797d95a3749e6e943c",
+      "size": 1822,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-052",
+      "title": "秋斋静思",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-052.webp",
+      "sha256": "b023a5d47517d0216917d1dac6e17bbfb2b352cdde329427de52e43a1a3d227c",
+      "size": 994,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-053",
+      "title": "月照书案",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-053.webp",
+      "sha256": "e58164cf48b3cbae899baf2db49806db20dc641649b3169394cf85219a89a364",
+      "size": 1892,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-054",
+      "title": "竹阁品茗",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-054.webp",
+      "sha256": "e91f74b421a36abcf0f92c864d661cdf4c669825a85f0f02e57efa85295f5d36",
+      "size": 1030,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-055",
+      "title": "灯火夜读",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-055.webp",
+      "sha256": "25674666d18f553951971b7e346a6740e5a54cbd8b3b7c9159bc3c51c2eb46aa",
+      "size": 1852,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-056",
+      "title": "雪夜围炉",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-056.webp",
+      "sha256": "1d3da46d9af84202af2befab603d6397f8db7d7502d9d1ec00de83566513e5d9",
+      "size": 1028,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-057",
+      "title": "云端归鹤",
+      "series": "晨岚",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-057.webp",
+      "sha256": "a83a56c78a5699e86525d8e5f5a3d1e7cd219abf76d64c7b14c1ba2b349d5807",
+      "size": 1700,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-058",
+      "title": "墨池游鳞",
+      "series": "青瓷",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-058.webp",
+      "sha256": "bd7d8e2a5e2374f5c35ab605af0e2eb65cda818b77ac25530acd58f9b75dad0c",
+      "size": 3008,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-059",
+      "title": "孤鸿远影",
+      "series": "烟雨",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-059.webp",
+      "sha256": "19e1968e22a6bab655165e0c16732ae1d8729630fa01c50b3e20791d3f3565e3",
+      "size": 1724,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-060",
+      "title": "霜林栖雀",
+      "series": "霜林",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-060.webp",
+      "sha256": "17353e9e160605e29205c385b5f979b89ac6f42b263c6dbcd7d51754372354e9",
+      "size": 2284,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-061",
+      "title": "月夜白鹭",
+      "series": "月白",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-061.webp",
+      "sha256": "439cf05421a58929d37ca8536438b484aaa51e2a7c09124e1ab39b11ca9701a3",
+      "size": 1752,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-062",
+      "title": "清波戏鲤",
+      "series": "竹露",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-062.webp",
+      "sha256": "b2ee0d8313954b763f0cd0f0b4aa1b5141b4e5c3187331c09216754929ebee0a",
+      "size": 2440,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-063",
+      "title": "晚霞双雁",
+      "series": "晚照",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-063.webp",
+      "sha256": "9b458cfe2e55dc34bd591c3b28bc62e4db2190216c411785d23a59127f397d7e",
+      "size": 1726,
+      "mime": "image/webp"
+    },
+    {
+      "id": "exl-064",
+      "title": "雪野寒鸦",
+      "series": "松雪",
+      "url": "https://raw.githubusercontent.com/amphiscope/superint-releases/art-pool/images/exl-064.webp",
+      "sha256": "a51447d858ae0ee98099003ee2f698500fa6c64e359557fd00af10b4b2a4b4d0",
+      "size": 2318,
+      "mime": "image/webp"
+    }
+  ]
+}
