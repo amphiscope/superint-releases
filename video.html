@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SuperInt — 产品演示视频</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0d14;
+        --surface: rgba(255, 255, 255, 0.05);
+        --border: rgba(255, 255, 255, 0.11);
+        --ink: #f3f5fb;
+        --muted: #98a0b8;
+        --accent: #6c5ce7;
+        --accent-hover: #7c6ef0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 20px 36px;
+        background:
+          radial-gradient(900px 460px at 20% 0%, rgba(108, 92, 231, 0.18), transparent 65%),
+          radial-gradient(760px 420px at 85% 100%, rgba(34, 197, 94, 0.1), transparent 65%),
+          var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .shell {
+        width: 100%;
+        max-width: 1080px;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 16px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .brand-title {
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      .brand-sub {
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border-radius: 10px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+      }
+      .btn:active {
+        transform: scale(0.98);
+      }
+      .btn-primary {
+        background: var(--accent);
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+      }
+      .btn-primary:hover {
+        background: var(--accent-hover);
+      }
+      .btn-ghost {
+        background: var(--surface);
+        color: var(--ink);
+        border: 1px solid var(--border);
+      }
+      .btn-ghost:hover {
+        background: rgba(255, 255, 255, 0.09);
+        border-color: rgba(255, 255, 255, 0.22);
+      }
+      .stage {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 16px;
+        overflow: hidden;
+        background: #05070c;
+        border: 1px solid var(--border);
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.58);
+      }
+      video {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: contain;
+        background: #05070c;
+      }
+      footer {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 14px;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+      footer a {
+        color: #c7cbdf;
+        text-decoration: none;
+      }
+      footer a:hover {
+        color: #fff;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <div class="brand">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect width="24" height="24" rx="6" fill="#6C5CE7" fill-opacity="0.18" />
+            <path d="M7.5 8.5L12 5.5L16.5 8.5V15.5L12 18.5L7.5 15.5V8.5Z" stroke="#A29BFE" stroke-width="1.8" stroke-linejoin="round" />
+            <circle cx="12" cy="12" r="2.2" fill="#FFFFFF" />
+          </svg>
+          <div>
+            <div class="brand-title">SuperInt 功能演示</div>
+            <div class="brand-sub">95s · 1080p · 建议开启声音观看（含原生提示音与自定义音效演示）</div>
+          </div>
+        </div>
+        <nav class="actions">
+          <a class="btn btn-primary" href="./">进入在线互动 Demo →</a>
+          <a class="btn btn-ghost" href="https://github.com/amphiscope/superint-releases/releases/latest">下载安装包</a>
+        </nav>
+      </header>
+
+      <div class="stage">
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          poster="./preview-poster.jpg"
+        >
+          <source src="./showcase.mp4" type="video/mp4" />
+          你的浏览器不支持内嵌播放，请直接 <a href="./showcase.mp4">下载演示视频 (MP4)</a>。
+        </video>
+      </div>
+
+      <footer>
+        <span>SuperInt from amphiscope · 侧边伴随 · 跨桌面跳转 · 远端 SSH · 用量与上下文分析 · 自定义音效</span>
+        <a href="https://github.com/amphiscope/superint-releases">返回 GitHub 仓库</a>
+      </footer>
+    </main>
+  </body>
+</html>
