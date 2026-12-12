@@ -1,0 +1,82 @@
+name: "🐛 报告 Bug"
+description: "反馈程序异常、卡顿、兼容性或网络诊断问题"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 提交前请确认
+        1. 建议附带客户端一键导出的脱敏诊断 JSON，有助于快速定位环境与版本问题。
+        2. **⚠️ 安全红线**：请**绝不要**粘贴任何 API Key、代理账号密码、订阅链接、原始代理配置文件、SSH 私钥或激活码！
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "运行平台"
+      options:
+        - "macOS (Apple Silicon)"
+        - "Windows (x64)"
+        - "Linux CLI (远端 SSH 主机)"
+        - "跨平台 / 多机同步"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "SuperInt 版本号"
+      description: "可在客户端「设置 → 系统与更新」或关于页查看"
+      placeholder: "例如：0.3.7"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "问题所属模块"
+      options:
+        - "边缘伴随 / 实时会话 / 快捷审批"
+        - "首页额度监控"
+        - "用量与上下文分析"
+        - "网络环境体检与配置"
+        - "提示音与通知"
+        - "插件 / 主题 / 表盘卡槽"
+        - "安装 / 增量更新 / 崩溃闪退"
+        - "其他"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "现象描述与复现步骤"
+      description: "建议包含：1) 实际发生了什么  2) 怎么复现  3) 原本预期的表现。也可直接粘贴截图。"
+      placeholder: |
+        【现象】...
+        【复现步骤】
+        1. ...
+        2. ...
+        【预期行为】...
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostic_json
+    attributes:
+      label: "客户端脱敏诊断 JSON（强烈推荐，大幅提速定位）"
+      description: "粘贴 SuperInt 一键导出的脱敏诊断 JSON（如 superint.issue-pack.v1 / superint.network-diagnostic.v1）。"
+      render: json
+      placeholder: '{ "schema": "...", "sanitized": true }'
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "隐私与基础自检"
+      options:
+        - label: "我已确认提交的文字、JSON 和截图中**不包含**任何 API Key、代理密码、订阅链接、原始配置文件或个人敏感信息"
+          required: true
+        - label: "我已检查过已开启的 Issues，尽量避免重复提交同一问题"
+          required: false

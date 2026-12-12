@@ -1,0 +1,57 @@
+name: "💡 功能建议与想法"
+description: "分享使用场景痛点、新 Agent 适配需求，或插件/表盘卡片创意"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎分享你在多 Agent 工作流中的真实场景与痛点，写清**卡点与期望体验**比长篇实现方案更有帮助。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "建议类别"
+      options:
+        - "内核交互与伴随体验"
+        - "新 AI Agent / CLI 适配"
+        - "额度监控 / 用量与上下文洞察"
+        - "插件 / 主题皮肤 / 首页表盘卡片"
+        - "跨端体验（如移动端伴随 / 远端 SSH）"
+        - "其他"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "使用场景、痛点与期望体验"
+      description: "告诉我们你在什么工作流下被卡住了，希望 SuperInt 怎么帮你省心。"
+      placeholder: |
+        【我的使用场景】...
+        【当前痛点】...
+        【期望体验】...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: placement
+    attributes:
+      label: "你觉得它更适合放在哪一层？"
+      description: "进阶与个性化能力通常会优先评估以插件形式承接"
+      options:
+        - "不确定，交给维护者评估"
+        - "核心内置能力（所有用户高频刚需）"
+        - "做成官方或社区插件 / 主题更合适"
+    validations:
+      required: false
+
+  - type: textarea
+    id: context_json
+    attributes:
+      label: "可选：客户端脱敏环境摘要 JSON（superint.feature-pack.v1）"
+      description: "有助于我们了解你的系统与常用 Agent 组合，不含隐私信息。"
+      render: json
+      placeholder: '{ "schema": "superint.feature-pack.v1", "sanitized": true }'
+    validations:
+      required: false

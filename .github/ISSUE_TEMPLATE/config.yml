@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🛡️ 隐私与数据安全说明"
+    url: "https://github.com/amphiscope/superint-releases/blob/main/PRIVACY_AND_SECURITY.md"
+    about: "查看本地数据边界、官方联网请求与反馈脱敏约定"
+  - name: "📦 下载最新正式版（Releases）"
+    url: "https://github.com/amphiscope/superint-releases/releases/latest"
+    about: "获取 macOS / Windows 安装包、Linux CLI 与 SHA256SUMS"
